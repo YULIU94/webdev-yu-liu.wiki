@@ -21,8 +21,12 @@ The solution to the above problem is creating a platform where people can choose
 * Administrators
 * Senior administrators
 
-
-
+## User goals
+| Goal\User Type           | Anonymous User | General Users | Team/Group Users | Administrators |
+|--------------------------|----------------|---------------|------------------|----------------|
+| View some public info    | *              |               |                  |                |
+| Link to certain websites | *              | *             | *                |                |
+| Register                 | *              |               |                  |                |
 
 
 
