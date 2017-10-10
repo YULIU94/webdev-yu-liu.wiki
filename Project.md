@@ -65,6 +65,14 @@ The solution to the above problem is creating a platform where people can choose
 | Videos                                | View(Partial),Like | View(Partial),Comment,Post,Like | View,Comment,Post,Like | View,Post,Manage | View,Post,Manage | View,Post,Manage      |
 
 
+## Object Relations
 
+| Object Relation (From/To) | Games                                 | Teams                                 | News                      | Articles                      | Videos                      |
+|---------------------------|---------------------------------------|---------------------------------------|---------------------------|-------------------------------|-----------------------------|
+| Games                     |                                       | A team has its game list              | News are grouped by games | Articles are grouped by games | Videos are grouped by games |
+| Teams                     | A game has a list of related teams    |                                       | News are grouped by teams | Articles are grouped by teams | Videos are grouped by teams |
+| News                      | A game has a list of related news     | A team has a list of related news     |                           |                               |                             |
+| Articles                  | A game has a list of related articles | A team has a list of related articles |                           |                               |                             |
+| Videos                    | A game has a list of related videos   | A team has a list of related videos   |                           |                               |                             |
 
 
