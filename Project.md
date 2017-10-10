@@ -27,7 +27,7 @@ The solution to the above problem is creating a platform where people can choose
 * Administrators
 * Senior administrators
 
-## User goals
+## User Goals
 | User Goal                         | Anonymous | General User | Member User | Media | Administrator | Advance Administrator |
 |-----------------------------------|-----------|--------------|-------------|-------|---------------|-----------------------|
 | Login to the website              |           | *            | *           | *     | *             | *                     |
@@ -42,9 +42,27 @@ The solution to the above problem is creating a platform where people can choose
 | Manage administrators             |           |              |             |       | *             | *                     |
 
 
+## User Relations
+
+| User Relation (From/To) | Anonymous | General User                        | Member User                         | Media        | Administrator                      | Advance Administrator             |
+|-------------------------|-----------|-------------------------------------|-------------------------------------|--------------|------------------------------------|-----------------------------------|
+| Anonymous               |           |                                     |                                     |              |                                    |                                   |
+| General User            |           | follow,unfollow,send message, block | follow,unfollow,send message, block | send message | Delete,Send message,Manage content | Delete,Sendmessage,Manage content |
+| Member User             |           | follow,unfollow,send message, block | follow,unfollow,send message, block | send message | Delete,Sendmessage,Manage content  | Delete,Sendmessage,Manage content |
+| Media                   |           | follow,unfollow,send message        | follow,unfollow,send message        |              | Delete,Sendmessage,Manage content  | Delete,Sendmessage,Manage content |
+| Administrator           |           |                                     |                                     |              |                                    | Add,Delete                        |
+| Advance Administrator   |           |                                     |                                     |              |                                    |                                   |
 
 
+## User/Domain Object Relation
 
+| User/Domain Object Relation (From/To) | Anonymous          | General User                    | Member User            | Media            | Administrator    | Advance Administrator |
+|---------------------------------------|--------------------|---------------------------------|------------------------|------------------|------------------|-----------------------|
+| Games                                 | View(Partial),Like | View(Partial),Comment,Like      | View,Comment,Like      | View,Post,Manage | View,Post,Manage | View,Post,Manage      |
+| Teams                                 | View(Partial),Like | View(Partial),Comment,Like      | View,Comment,Like      | View,Post,Manage | View,Post,Manage | View,Post,Manage      |
+| News                                  | View(Partial),Like | View(Partial),Comment,Like      | View,Comment,Like      | View,Post,Manage | View,Post,Manage | View,Post,Manage      |
+| Articles                              | View(Partial),Like | View(Partial),Comment,Post,Like | View,Comment,Post,Like | View,Post,Manage | View,Post,Manage | View,Post,Manage      |
+| Videos                                | View(Partial),Like | View(Partial),Comment,Post,Like | View,Comment,Post,Like | View,Post,Manage | View,Post,Manage | View,Post,Manage      |
 
 
 
